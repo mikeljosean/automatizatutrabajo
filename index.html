@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutomatizaTuTrabajo — Automatización de procesos, datos e IA</title>
+  <meta name="description" content="AutomatizaTuTrabajo diseña e implementa automatización, analítica e inteligencia artificial para mantenimiento, compras, logística y finanzas.">
+  <meta property="og:title" content="AutomatizaTuTrabajo">
+  <meta property="og:description" content="Tu trabajo, sin la parte repetitiva. Automatización de procesos, datos e inteligencia artificial.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="marca/simbolo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a class="lock" href="#inicio" aria-label="AutomatizaTuTrabajo, inicio">
+      <span class="mark" aria-hidden="true">A</span><span class="wordmark">AutomatizaTuTrabajo</span>
+    </a>
+    <nav class="nav-links" id="menu">
+      <a href="#areas">Áreas</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#tecnologia">Tecnología</a>
+      <a href="#metodo">Método</a>
+      <a href="#formacion">Formación</a>
+      <a href="#acerca">Acerca de</a>
+      <a class="btn btn-sm" href="#contacto">Contacto</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">Menú</button>
+  </div>
+</header>
+
+<main>
+
+<!-- INICIO -->
+<section class="hero" id="inicio">
+  <div class="container hero-in">
+    <div class="hero-copy">
+      <h1 aria-label="Tu trabajo, sin la parte repetitiva.">
+        <span class="line" aria-hidden="true"><span>Tu trabajo,</span></span>
+        <span class="line" aria-hidden="true"><span>sin la parte</span></span>
+        <span class="line" aria-hidden="true"><span>repetitiva.</span></span>
+      </h1>
+      <p class="lead">AutomatizaTuTrabajo diseña e implementa automatización, analítica e inteligencia artificial para las áreas de mantenimiento, compras, logística y finanzas.</p>
+      <div class="cta">
+        <a class="btn" href="#contacto">Agendar un diagnóstico <span class="kbd" aria-hidden="true">↵</span></a>
+        <a class="text-link" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+
+    <div class="keydemo" aria-label="Demostración: unas casillas se completan a mano y el resto con una sola tecla">
+      <div class="cells" id="cells" aria-hidden="true"></div>
+      <div class="keydemo-foot">
+        <p id="demo-status" aria-live="polite"></p>
+        <button class="bigkey" id="demo-run" type="button" aria-label="Ejecutar la demostración">↵</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ÁREAS -->
+<section id="areas">
+  <div class="container">
+    <div class="rule"></div>
+    <div class="split">
+      <h2 data-rise>Si una tarea se repite, se puede automatizar.</h2>
+      <p class="sec-lead">AutomatizaTuTrabajo trabaja con cualquier área que haga lo mismo todos los días. El método no cambia: entender el proceso, medir el tiempo que consume y automatizarlo.</p>
+    </div>
+    <div class="areas">
+      <article>
+        <span class="key">Mantenimiento</span>
+        <ul><li>Creación masiva de avisos y órdenes</li><li>Planes preventivos y hojas de ruta</li><li>Tablero de backlog y cumplimiento</li></ul>
+      </article>
+      <article>
+        <span class="key">Compras</span>
+        <ul><li>Solicitudes y pedidos en lote</li><li>Seguimiento de entregas de proveedores</li><li>Comparativo de cotizaciones</li></ul>
+      </article>
+      <article>
+        <span class="key">Almacén y logística</span>
+        <ul><li>Movimientos y reservas en lote</li><li>Reportes de stock y rotación</li><li>Conteos y ajustes de inventario</li></ul>
+      </article>
+      <article>
+        <span class="key">Finanzas</span>
+        <ul><li>Conciliaciones y cierres</li><li>Cargas contables masivas</li><li>Reportes que se actualizan solos</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="dark" id="servicios">
+  <div class="container">
+    <div class="rule"></div>
+    <div class="split">
+      <h2 data-rise>Del proceso manual a la automatización en operación.</h2>
+      <p class="sec-lead">Cuatro líneas de trabajo que pueden contratarse por separado o como un solo proyecto.</p>
+    </div>
+    <div class="svc" id="svc">
+      <article class="svc-item open">
+        <h3><button aria-expanded="true" aria-controls="svc-1">Automatización de procesos<i aria-hidden="true"></i></button></h3>
+        <p class="svc-sum">Tareas repetitivas convertidas en una sola ejecución: cargas masivas, descargas, cruces de información y envíos.</p>
+        <div class="svc-more" id="svc-1"><div>
+          <ul><li>Scripts y robots sobre el sistema de gestión de la empresa</li><li>Macros y programas que sustituyen el trabajo en hojas de cálculo</li><li>Tareas programadas que corren sin intervención</li></ul>
+        </div></div>
+      </article>
+      <article class="svc-item">
+        <h3><button aria-expanded="false" aria-controls="svc-2">Analítica y reportes<i aria-hidden="true"></i></button></h3>
+        <p class="svc-sum">Tableros e indicadores que se actualizan solos, con datos en los que la dirección puede confiar.</p>
+        <div class="svc-more" id="svc-2"><div>
+          <ul><li>Modelo de datos conectado a las fuentes de la empresa</li><li>Indicadores de operación, gasto, inventario y resultados</li><li>Reportes periódicos enviados de forma automática</li></ul>
+        </div></div>
+      </article>
+      <article class="svc-item">
+        <h3><button aria-expanded="false" aria-controls="svc-3">Inteligencia artificial y aplicaciones<i aria-hidden="true"></i></button></h3>
+        <p class="svc-sum">Asistentes de IA, aplicaciones internas y flujos de aprobación diseñados para la operación de cada cliente.</p>
+        <div class="svc-more" id="svc-3"><div>
+          <ul><li>Agentes que leen documentos, clasifican solicitudes y redactan borradores</li><li>Aplicaciones para capturar, aprobar y dar seguimiento</li><li>Software a medida e integraciones entre sistemas</li></ul>
+        </div></div>
+      </article>
+      <article class="svc-item">
+        <h3><button aria-expanded="false" aria-controls="svc-4">Formación para equipos<i aria-hidden="true"></i></button></h3>
+        <p class="svc-sum">Talleres prácticos con los archivos y procesos reales del equipo, en modalidad presencial o remota.</p>
+        <div class="svc-more" id="svc-4"><div>
+          <ul><li>Contenido adaptado al nivel y a las herramientas del equipo</li><li>Ejercicios sobre casos propios, no ejemplos de manual</li><li>Material y grabaciones para consulta posterior</li></ul>
+        </div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TECNOLOGÍA -->
+<section id="tecnologia">
+  <div class="container">
+    <div class="rule"></div>
+    <div class="split">
+      <h2 data-rise>La herramienta se elige según el proceso, no al revés.</h2>
+      <p class="sec-lead">AutomatizaTuTrabajo no está atada a un fabricante. Cada solución usa la tecnología que resuelve el problema con menos fricción para el equipo.</p>
+    </div>
+    <div class="tech">
+      <div><h3>Sistemas de gestión</h3><ul><li>SAP y otros ERP</li><li>Sistemas web y de escritorio</li><li>Integración por API</li><li>Automatización robótica (RPA)</li></ul></div>
+      <div><h3>Datos y analítica</h3><ul><li>SQL y bases de datos</li><li>Python</li><li>Power BI</li><li>Modelos de datos</li></ul></div>
+      <div><h3>Oficina y flujo de trabajo</h3><ul><li>Excel y VBA</li><li>Power Automate</li><li>Power Apps</li><li>Correo, SharePoint y Teams</li></ul></div>
+      <div><h3>Inteligencia artificial</h3><ul><li>Agentes y asistentes</li><li>Lectura de documentos</li><li>Clasificación y redacción</li><li>Software a medida</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="tint" id="metodo">
+  <div class="container">
+    <div class="rule"></div>
+    <div class="split">
+      <h2 data-rise>Alcance, plazo y precio definidos antes de empezar.</h2>
+      <p class="sec-lead">Cada proyecto sigue tres etapas, con un entregable claro en cada una.</p>
+    </div>
+    <ol class="steps" id="steps">
+      <li><span class="key">1</span><h3>Diagnóstico</h3><p>Una sesión de 30 minutos para revisar el proceso y ubicar dónde se concentra el trabajo manual.</p></li>
+      <li><span class="key">2</span><h3>Propuesta</h3><p>Un documento con el alcance, el plazo y la inversión. Sin costos abiertos.</p></li>
+      <li><span class="key">3</span><h3>Entrega</h3><p>La automatización en operación, documentada, y el equipo capacitado para usarla y mantenerla.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FORMACIÓN -->
+<section id="formacion">
+  <div class="container">
+    <div class="rule"></div>
+    <div class="split">
+      <h2 data-rise>Programas para aprender a automatizar el trabajo propio.</h2>
+      <p class="sec-lead">AutomatizaTuTrabajo prepara sus primeros programas en línea. La lista de espera recibe el aviso de apertura antes que nadie.</p>
+    </div>
+    <div class="list">
+      <article><h3>SAP Scripting desde cero</h3><p>Grabar, editar y lanzar scripts para automatizar transacciones.</p><span class="soon">Próximamente</span><button class="text-link" data-course="SAP Scripting desde cero">Lista de espera</button></article>
+      <article><h3>Python para el trabajo de oficina</h3><p>Leer archivos, cruzar bases y generar reportes sin intervención manual.</p><span class="soon">Próximamente</span><button class="text-link" data-course="Python para el trabajo de oficina">Lista de espera</button></article>
+      <article><h3>Power BI para reportes automáticos</h3><p>Modelo de datos, indicadores y tableros conectados a las fuentes de la empresa.</p><span class="soon">Próximamente</span><button class="text-link" data-course="Power BI para reportes automáticos">Lista de espera</button></article>
+      <article><h3>IA aplicada al trabajo</h3><p>Inteligencia artificial para analizar datos, redactar y crear herramientas propias.</p><span class="soon">Próximamente</span><button class="text-link" data-course="IA aplicada al trabajo">Lista de espera</button></article>
+    </div>
+  </div>
+</section>
+
+<!-- ACERCA DE -->
+<section class="tint" id="acerca">
+  <div class="container">
+    <div class="rule"></div>
+    <div class="split">
+      <h2 data-rise>Automatización hecha desde el lado del negocio.</h2>
+      <p class="sec-lead">AutomatizaTuTrabajo parte de una idea sencilla: quien conoce el proceso es quien mejor puede automatizarlo. Por eso sus soluciones nacen en la operación y no en la tecnología.</p>
+    </div>
+    <div class="about">
+      <ul class="diff">
+        <li><h3>Conocimiento del proceso</h3><p>Una orden de mantenimiento, una solicitud de pedido o un cierre contable no necesitan explicación.</p></li>
+        <li><h3>Sin depender de TI</h3><p>Las soluciones funcionan con las herramientas y los permisos que el equipo ya tiene.</p></li>
+        <li><h3>Tecnología sin ataduras</h3><p>ERP, datos, hojas de cálculo o inteligencia artificial: se usa lo que mejor resuelve cada proceso.</p></li>
+      </ul>
+      <aside class="founder">
+        <div class="photo" aria-hidden="true">ML</div>
+        <h3 data-text="founder">Mikel Lara</h3>
+        <p class="role">Fundador y director</p>
+        <p>Licenciado en Contabilidad y Finanzas, con maestría en Business Analytics en curso. Dirige los proyectos y los programas de formación de AutomatizaTuTrabajo.</p>
+      </aside>
+    </div>
+
+    <div class="channels">
+      <p>AutomatizaTuTrabajo publica cada semana automatizaciones explicadas paso a paso.</p>
+      <div>
+        <a class="text-link" data-link="youtube" href="#" target="_blank" rel="noopener">YouTube</a>
+        <a class="text-link" data-link="tiktok" href="#" target="_blank" rel="noopener">TikTok</a>
+        <a class="text-link" data-link="linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="dark" id="contacto">
+  <div class="container contact">
+    <div>
+      <h2 data-rise>¿Qué proceso conviene automatizar primero?</h2>
+      <p class="sec-lead">Basta con describir la tarea que más tiempo consume en el área. AutomatizaTuTrabajo responde con una primera valoración y, si procede, agenda el diagnóstico sin costo.</p>
+      <p class="direct">Correo directo<br><a data-link="email" href="#"></a></p>
+    </div>
+    <form id="contact-form" novalidate>
+      <label>Nombre<input type="text" name="nombre" required autocomplete="name"></label>
+      <label>Correo<input type="email" name="correo" required autocomplete="email"></label>
+      <label>Interés
+        <select name="interes" id="interes">
+          <option>Proyecto para una empresa</option>
+          <option>Formación para un equipo</option>
+          <option>Lista de espera de programas</option>
+          <option>Otro</option>
+        </select>
+      </label>
+      <label>Mensaje<textarea name="mensaje" id="mensaje" rows="4" required placeholder="Área, proceso y tiempo que consume hoy"></textarea></label>
+      <button class="btn btn-y" type="submit">Enviar mensaje <span class="kbd" aria-hidden="true">↵</span></button>
+      <p class="form-note" id="form-note" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-in">
+    <span class="lock"><span class="mark" aria-hidden="true">A</span><span class="wordmark">AutomatizaTuTrabajo</span></span>
+    <span>Automatización de procesos, datos e inteligencia artificial</span>
+    <span>© <span id="year"></span> AutomatizaTuTrabajo</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
