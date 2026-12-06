@@ -3,3 +3,4 @@ MARCA.md
 .claude/
 marca/*
 !marca/simbolo.svg
+*.zip

@@ -7,9 +7,8 @@ const CONFIG = {
   tiktok: "https://www.tiktok.com/@automatizatutrabajo",
   youtube: "https://www.youtube.com/@automatizatutrabajo",
   linkedin: "",                                  // vacío = el enlace no se muestra
-  // Opcional: endpoint de Formspree (https://formspree.io) para que el formulario
-  // envíe sin abrir el programa de correo. Ej: "https://formspree.io/f/abcdwxyz"
-  formEndpoint: "",
+  // Archivo del hosting que envía el formulario por correo. Vacío = se abre el programa de correo del visitante.
+  formEndpoint: "send.php",
 };
 
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -216,16 +215,17 @@ form.addEventListener("submit", async (e) => {
         headers: { Accept: "application/json" },
         body: new FormData(form),
       });
-      if (!res.ok) throw new Error(res.status);
+      const out = await res.json();
+      if (!res.ok || !out.ok) throw new Error(res.status);
       form.reset();
       note.textContent = "Mensaje enviado. AutomatizaTuTrabajo responderá pronto.";
+      return;
     } catch {
-      note.textContent = "El mensaje no se envió. Correo directo: " + CONFIG.email;
+      // Si el envío directo falla, se usa el programa de correo como respaldo.
     }
-    return;
   }
 
-  // Sin endpoint configurado: abre el programa de correo del visitante.
+  // Respaldo: abre el programa de correo del visitante con el mensaje listo.
   const subject = `[Web] ${data.interes} — ${data.nombre}`;
   const body = `${data.mensaje}\n\n${data.nombre}\n${data.correo}`;
   location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;

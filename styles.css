@@ -196,6 +196,7 @@ select option { color: var(--ink); background: var(--blanco); }
 textarea { resize: vertical; }
 ::placeholder { color: #77736a; }
 form .btn { justify-self: start; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .form-note { font-size: .92rem; color: var(--amarillo); min-height: 1.5em; }
 
 /* ---------- Pie ---------- */
